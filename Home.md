@@ -14,3 +14,71 @@
     1. https://scikit-learn.org
 * Graph analysis:
     1. https://networkx.github.io
+
+## Misc
+
+Guides:
+
+- http://www.brics.dk/SootGuide/
+- https://github.com/Sable/soot/wiki/Implementing-an-intra-procedural-data-flow-analysis-in-Soot
+- https://www.rasthofer.info/publications/paper/RV2013-AndroidTutorial.pdf
+- Using Soot to instrument a class file https://www.sable.mcgill.ca/soot/tutorial/profiler2/index.html
+- https://github.com/Sable/soot/wiki/Using-Soot-as-a-Program-Optimizer
+- https://stackoverflow.com/questions/44944837/how-to-create-a-control-flow-graph-with-soot
+
+Projects:
+
+- https://github.com/secure-software-engineering/FlowDroid
+- https://github.com/Sable/soot
+- https://github.com/MIT-PAC/droidsafe-src
+- https://github.com/grievejia/CostInstrument
+- https://www.abartel.net/dexpler/
+- https://github.com/CalebFenton/simplify/
+- https://github.com/CalebFenton/dex-oracle
+- https://sourceforge.net/projects/proguard/
+- https://github.com/JesusFreke/smali
+- https://github.com/skylot/jadx
+- https://github.com/necst/aamo
+- https://github.com/pxb1988/dex2jar
+- https://github.com/secure-software-engineering/SuSi
+- https://sourceforge.net/p/dex2jar/wiki/DecryptStrings/
+- http://siis.cse.psu.edu/ded/
+- https://github.com/izgzhen/java2smali
+- https://github.com/SUPERAndroidAnalyzer/super
+
+Blogs:
+
+- https://rednaga.io
+- https://www.evilsocket.net/2016/04/18/how-i-defeated-an-obfuscated-and-anti-tamper-apk-with-some-python-and-a-home-made-smali-emulator/
+- http://calebfenton.github.io
+- https://blog.datarepo.cn/2017/12/30/android-malware-datasets/
+
+QA:
+
+- https://stackoverflow.com/questions/12703500/is-it-possible-to-use-the-soot-analyses-without-calling-soot-main-main
+
+Meta:
+
+- Android (Investigative) Tools http://cecs.wright.edu/~pmateti/Courses/4440/Lectures/Tools/
+- https://www.csc2.ncsu.edu/faculty/xjiang4/alerts.html Mobile Security Alerts
+
+Datasets:
+
+- https://github.com/secure-software-engineering/DroidBench
+- https://f-droid.org/en/
+- http://www.malgenomeproject.org
+- http://modroid.co.nf/research/ M0Droid
+- https://www.sec.cs.tu-bs.de/~danarp/drebin/
+- http://contagiodump.blogspot.com/2013/03/16800-clean-and-11960-malicious-files.html ContagioDump
+- https://github.com/ashishb/android-malware
+- http://kharon.gforge.inria.fr/dataset/
+- http://amd.arguslab.org
+- https://www.unb.ca/cic/datasets/android-adware.html
+- http://pralab.diee.unica.it/en/AndroidPRAGuardDataset
+- https://androzoo.uni.lu
+- https://koodous.com
+- ANDROZO
+
+Lecture Slides:
+
+- http://www.cs.northwestern.edu/~ychen/classes/cs450-f16/lectures/10.10_Static%20Analysis.pdf Taint Analysis
