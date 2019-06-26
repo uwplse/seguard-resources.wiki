@@ -12,6 +12,7 @@
     5. https://github.com/uwplse/seguard-resources/wiki/Soot-Reference
 * Machine Learning:
     1. https://scikit-learn.org
+    2. https://github.com/Microsoft/gated-graph-neural-network-samples
 * Graph analysis:
     1. https://networkx.github.io
 
