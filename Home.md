@@ -5,7 +5,7 @@
 ## Library references
 
 * Static analysis:
-    1. https://www.sable.mcgill.ca/soot/
+    1. https://www.sable.mcgill.ca/soot/, https://www.sable.mcgill.ca/soot/doc/index.html
     2. https://www.bodden.de/pubs/bodden12inter-procedural.pdf
     3. https://github.com/sable/soot/wiki
     4. https://github.com/sable/heros
