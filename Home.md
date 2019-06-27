@@ -10,6 +10,7 @@
     3. https://github.com/sable/soot/wiki
     4. https://github.com/sable/heros
     5. https://github.com/uwplse/seguard-resources/wiki/Soot-Reference
+    6. http://cs.au.dk/~amoeller/mis/soot.pdf
 * Machine Learning:
     1. https://scikit-learn.org
     2. https://github.com/Microsoft/gated-graph-neural-network-samples
