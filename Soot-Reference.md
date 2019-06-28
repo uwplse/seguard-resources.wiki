@@ -3,7 +3,7 @@
     * the main class (entry point)
     * points-to info
     * call-graphs
-* Points-to analysis: SPARK, Paddle, VTA
+* Points-to analysis: SPARK, Paddle, VTA, CHA
      * It seems like VTA has more information than SPARK, but some of them might be wrong
 * A Unit is a statement
     * Get values used in it: getUseBoxes
