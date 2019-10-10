@@ -1,0 +1,2 @@
+- [jadx](https://github.com/skylot/jadx): use jadx-gui for its GUI version
+- [VirusTotal](https://www.virustotal.com/gui/): online APK scanner
