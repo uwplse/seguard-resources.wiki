@@ -71,3 +71,9 @@
 
 
 - [droidsafe-src/SootUtils.java at master · MIT-PAC/droidsafe-src](https://github.com/MIT-PAC/droidsafe-src/blob/master/src/main/java/droidsafe/utils/SootUtils.java)
+
+
+
+- [Implementing an intra procedural data flow analysis in Soot · Sable/soot Wiki](https://github.com/Sable/soot/wiki/Implementing-an-intra-procedural-data-flow-analysis-in-Soot)
+- [java - Is it Possible to Use the Soot Analyses Without Calling soot.Main.main(...)? - Stack Overflow](https://stackoverflow.com/questions/12703500/is-it-possible-to-use-the-soot-analyses-without-calling-soot-main-main)
+- [LNCS 8174 - Instrumenting Android and Java Applications as Easy as abc - RV2013-AndroidTutorial.pdf](https://www.rasthofer.info/publications/paper/RV2013-AndroidTutorial.pdf)
