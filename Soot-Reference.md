@@ -81,6 +81,7 @@
 
 How to create dummyMain (from FlowDroid):
 
+```
 //        parseAppResources(apkPath);
 //        entryPointCreator = createEntryPointCreator(null);
 //        SootMethod dummyMainMethod = entryPointCreator.createDummyMain();
@@ -92,3 +93,4 @@ How to create dummyMain (from FlowDroid):
 //        // addClass() declares the given class as a library class. We need to
 //        // fix this.
 //        dummyMainMethod.getDeclaringClass().setApplicationClass();
+```
