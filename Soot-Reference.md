@@ -77,3 +77,18 @@
 - [Implementing an intra procedural data flow analysis in Soot · Sable/soot Wiki](https://github.com/Sable/soot/wiki/Implementing-an-intra-procedural-data-flow-analysis-in-Soot)
 - [java - Is it Possible to Use the Soot Analyses Without Calling soot.Main.main(...)? - Stack Overflow](https://stackoverflow.com/questions/12703500/is-it-possible-to-use-the-soot-analyses-without-calling-soot-main-main)
 - [LNCS 8174 - Instrumenting Android and Java Applications as Easy as abc - RV2013-AndroidTutorial.pdf](https://www.rasthofer.info/publications/paper/RV2013-AndroidTutorial.pdf)
+
+
+How to create dummyMain (from FlowDroid):
+
+//        parseAppResources(apkPath);
+//        entryPointCreator = createEntryPointCreator(null);
+//        SootMethod dummyMainMethod = entryPointCreator.createDummyMain();
+//        // Zhen: looks like for every intent receiver, a null intent is passed in
+//        Scene.v().setEntryPoints(Collections.singletonList(dummyMainMethod));
+//        if (!dummyMainMethod.getDeclaringClass().isInScene())
+//            Scene.v().addClass(dummyMainMethod.getDeclaringClass());
+//
+//        // addClass() declares the given class as a library class. We need to
+//        // fix this.
+//        dummyMainMethod.getDeclaringClass().setApplicationClass();
