@@ -30,6 +30,7 @@
 
 Guides:
 
+- https://maddiestone.github.io/AndroidAppRE/reversing_intro.html
 - http://www.brics.dk/SootGuide/
 - https://github.com/Sable/soot/wiki/Implementing-an-intra-procedural-data-flow-analysis-in-Soot
 - https://www.rasthofer.info/publications/paper/RV2013-AndroidTutorial.pdf
