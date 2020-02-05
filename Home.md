@@ -13,13 +13,6 @@
     5. https://github.com/uwplse/seguard-resources/wiki/Soot-Reference
     6. http://cs.au.dk/~amoeller/mis/soot.pdf
   - WALA:
-    1. http://wala.sourceforge.net/files/WALAJavaScriptTutorial.pdf
-    2. http://wala.sourceforge.net/wiki/index.php/UserGuide:Getting_Started
-    3. http://wala.sourceforge.net/wiki/index.php/Getting_Started:JavaScript_frontend
-    4. https://researcher.watson.ibm.com/researcher/files/us-dolby/SridharanWoW2015.pdf
-    5. https://github.com/wala/WALA/wiki/Getting-Started
-    6. http://wala.sourceforge.net/javadocs/trunk/
-    7. https://github.com/wala/WALA-start
 * Machine Learning:
     1. https://scikit-learn.org
     2. https://github.com/Microsoft/gated-graph-neural-network-samples
